@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programação Linear - ENADE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Programação Linear</h1>
+    <h2>Produção de Computadores</h2>
+
+    <div class="card">
+        <h3>Demandas</h3>
+
+        <label>Desktops</label>
+        <input type="number" id="desktop" value="16000">
+
+        <label>Notebooks</label>
+        <input type="number" id="notebook" value="6000">
+
+        <label>Netbooks</label>
+        <input type="number" id="netbook" value="28000">
+
+        <button onclick="resolver()">
+            Calcular Solução Ótima
+        </button>
+    </div>
+
+    <div class="card">
+        <h3>Modelo Matemático</h3>
+
+        <p>Min Z = 150000x + 210000y</p>
+
+        <p>8000x + 2000y ≥ demanda desktops</p>
+
+        <p>1000x + 1000y ≥ demanda notebooks</p>
+
+        <p>2000x + 7000y ≥ demanda netbooks</p>
+    </div>
+
+    <div class="card" id="resultado">
+        Aguardando cálculo...
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
